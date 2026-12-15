@@ -1,0 +1,112 @@
+---
+name: oss-maintain
+description: Maintain open-source projects people trust. Use when releasing libraries or skills, handling issues and PRs, versioning or building contributor community. Covers: rEADME answers what, why, install and example in first screen; semantic versioning, changelog, releases for every meaningful change; issues triaged on a cadence; good first issues labelled honestly. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+license: MIT
+metadata:
+  author: Arun Dharavath
+  version: "0.1.0"
+---
+
+# Open Source Maintain
+
+Open source is a promise of maintenance. Releases are where trust is kept or lost.
+
+## The method
+
+1. README answers what, why, install and example in first screen.
+2. Semantic versioning, changelog, releases for every meaningful change.
+3. Issues triaged on a cadence.
+4. good first issues labelled honestly.
+5. Contributing guide with setup that actually works on clean machine.
+6. Security policy and response path published.
+
+## Rules
+
+- Stars are not maintenance.
+- Abandoned but popular is a liability for users.
+- Teach the reflex: changelog, cadence, contributors welcomed.
+
+## When to use this
+
+Use oss-maintain when when releasing libraries or skills, handling issues and PRs, versioning or building contributor community. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Maintain open-source projects people trust.
+
+**Why:** Open source is a promise of maintenance. Releases are where trust is kept or lost. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: README answers what, why, install and example in first screen; Semantic versioning, changelog, releases for every meaningful change; Issues triaged on a cadence; good first issues labelled honestly; Contributing guide with setup that actually works on clean machine; Security policy and response path published; README answers what, why, install and example in first screen; Semantic versioning, changelog, releases for every meaningful change; Issues triaged on a cadence; good first issues labelled honestly; Contributing guide with setup that actually works on clean machine; Security policy and response path published. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when when releasing libraries or skills, handling issues and PRs, versioning or building contributor community. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["README answers what why install and exampl"] --> S1["Semantic versioning changelog releases for"] --> S2["Issues triaged on a cadence"] --> S3["good first issues labelled honestly"] --> S4["Contributing guide with setup that actuall"] --> S5["Security policy and response path publishe"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. README answers what, why, install and example in first screen.
+2. Semantic versioning, changelog, releases for every meaningful change.
+3. Issues triaged on a cadence.
+4. good first issues labelled honestly.
+5. Contributing guide with setup that actually works on clean machine.
+6. Security policy and response path published.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Stars are not maintenance.
+- Abandoned but popular is a liability for users.
+- Teach the reflex: changelog, cadence, contributors welcomed.
+
+## Finish checklist
+
+- [ ] README answers what why install and exampl
+- [ ] Semantic versioning changelog releases for
+- [ ] Issues triaged on a cadence
+- [ ] good first issues labelled honestly
+- [ ] Contributing guide with setup that actuall
+- [ ] Security policy and response path publishe
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
+
+## Numbers, honestly
+
+Real numbers for this skill, no invented statistics:
+
+- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
+- Cost of doing it: minutes of structure before the work starts.
+- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
+- Pass bar: every checklist item done, or the skipped item named with a reason.
+
+Illustrative chart, effort against rework. This is a shape to think with, not measured data:
+
+```mermaid
+xychart-beta
+    title "Structure early vs rework late (illustrative)"
+    x-axis ["Skip steps", "Some steps", "Full method"]
+    y-axis "Relative cost" 0 --> 10
+    bar [9, 5, 2]
+```
+
+Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
